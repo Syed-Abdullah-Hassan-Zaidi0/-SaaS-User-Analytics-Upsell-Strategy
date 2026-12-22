@@ -1,5 +1,11 @@
 # 📊 SaaS User Analytics & Upsell Strategy
 
+**[Open the live dashboard](https://syed-abdullah-hassan-zaidi0.github.io/-SaaS-User-Analytics-Upsell-Strategy/)**
+
+> **Note:** This project uses simulated data, generated in Python to practise SaaS analytics. It does not describe a real company.
+
+![SaaS Feature Adoption dashboard](docs/dashboard.jpg)
+
 ## 🧩 Problem Statement
 SaaS companies often focus heavily on churn reduction, but sustainable revenue growth depends on identifying **existing users who are likely to upgrade**.
 
